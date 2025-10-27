@@ -1,0 +1,163 @@
+:root {
+  /* Colors from design system */
+  --color-252525: #252525;
+  --color-ff9e9e: #ff9e9e;
+  --color-000000: #000000;
+  --color-91f48f: #91f48f;
+  --color-fff599: #fff599;
+  --color-ffffff: #ffffff;
+  --color-3b3b3b: #3b3b3b;
+  --color-9effff: #9effff;
+  --color-b69cff: #b69cff;
+  --color-fd99ff: #fd99ff;
+  --color-ff0000: #ff0000;
+  --color-c4c4c4: #c4c4c4;
+  --color-cfcfcf: #cfcfcf;
+  --color-9a9a9a: #9a9a9a;
+  --color-263238: #263238;
+  --color-d4d6d7: #d4d6d7;
+  --color-7f8a8e: #7f8a8e;
+  --color-3b464c: #3b464c;
+  --color-4fb6b2: #4fb6b2;
+  --color-d0d0d0: #d0d0d0;
+  --color-606060: #606060;
+  --color-30be71: #30be71;
+  --color-cccccc: #cccccc;
+  --color-f4f5d5: #f4f5d5;
+
+  /* Typography variables (selected ones used in this screen) */
+  --typo-13-family: 'Nunito', sans-serif;
+  --typo-13-size: 25px;
+  --typo-13-weight: 400;
+  --typo-13-line-height: 34.099998474121094px;
+  --typo-13-letter-spacing: 0px;
+  --typo-13-text-align: left;
+  --typo-13-color: var(--color-000000);
+
+  --typo-14-family: 'Nunito', sans-serif;
+  --typo-14-size: 43px;
+  --typo-14-weight: 600;
+  --typo-14-line-height: 58.65199661254883px;
+  --typo-14-letter-spacing: 0px;
+  --typo-14-text-align: left;
+  --typo-14-color: var(--color-ffffff);
+
+  /* Spacing tokens (subset as variables for potential usage) */
+  --spacing-24: 24px;
+  --spacing-365: 365px;
+  --radius-10: 10px;
+  --radius-15: 15px;
+  --radius-30: 30px;
+  --radius-60: 60px;
+
+  /* Shadows from design system */
+  --shadow-0: -5px 0px 10px 0 rgba(0,0,0,1);
+  --shadow-1: 0px 5px 10px 0 rgba(0,0,0,1);
+  --shadow-2: 45px -10px 80px 0 rgba(0,0,0,1);
+}
+
+/* Global reset for sizing precision */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--color-252525);
+}
+
+/* Screen container matches screen dimensions */
+.screen-container {
+  width: 414px;
+  height: 1100px;
+  position: relative;
+  overflow: hidden;
+  background: var(--color-252525);
+}
+
+/* Root frame with style_0 */
+.root-frame {
+  position: relative;
+  width: 414px;
+  height: 1100px;
+  background-color: var(--color-252525);
+  border-radius: 30px;
+}
+
+/* Generic building blocks */
+.container { position: absolute; }
+.rectangle { position: absolute; }
+.text { position: absolute; margin: 0; }
+.button { position: absolute; }
+.component { position: absolute; }
+.icon { position: absolute; }
+.icon-img { display: block; image-rendering: -webkit-optimize-contrast; }
+
+/* Typography application */
+.typo-13 {
+  font-family: var(--typo-13-family);
+  font-size: var(--typo-13-size);
+  font-weight: var(--typo-13-weight);
+  line-height: var(--typo-13-line-height);
+  letter-spacing: var(--typo-13-letter-spacing);
+  color: var(--typo-13-color);
+  text-align: var(--typo-13-text-align);
+}
+
+.typo-14 {
+  font-family: var(--typo-14-family);
+  font-size: var(--typo-14-size);
+  font-weight: var(--typo-14-weight);
+  line-height: var(--typo-14-line-height);
+  letter-spacing: var(--typo-14-letter-spacing);
+  color: var(--typo-14-color);
+  text-align: var(--typo-14-text-align);
+}
+
+/* Styles mapping from design_system.styles */
+.style-1 { background-color: var(--color-ff9e9e); border-radius: 10px; }
+.style-2 { /* black background hint on text nodes not applied as bg */ }
+.style-3 { background-color: var(--color-91f48f); border-radius: 10px; }
+.style-4 { background-color: var(--color-fff599); border-radius: 10px; }
+.style-5 { background-color: var(--color-ffffff); }
+.style-6 { background-color: var(--color-3b3b3b); border-radius: 15px; }
+.style-7 { background-color: var(--color-9effff); border-radius: 10px; }
+.style-8 { background-color: var(--color-b69cff); border-radius: 10px; }
+/* style_39 has shadows */
+.style-39 {
+  background-color: var(--color-252525);
+  border-radius: 50%;
+  box-shadow: var(--shadow-0), var(--shadow-1);
+}
+
+/* Specific shapes */
+.ellipse { position: absolute; border-radius: 50%; }
+
+/* Z-index layering in document order (later elements higher) */
+#node-125-175 { z-index: 1; }
+#node-125-176 { z-index: 2; }
+#node-125-177 { z-index: 3; }
+#node-125-178 { z-index: 4; }
+#node-125-179 { z-index: 5; }
+#node-125-180 { z-index: 6; }
+#node-125-181 { z-index: 7; }
+#node-125-186 { z-index: 8; }
+#node-125-187 { z-index: 9; }
+#node-125-188 { z-index: 10; }
+#node-125-189 { z-index: 11; }
+#node-125-190 { z-index: 12; }
+#node-136-37 { z-index: 13; }
+#node-136-38 { z-index: 14; }
+#node-136-39 { z-index: 15; }
+#node-136-40 { z-index: 16; }
+#node-125-191 { z-index: 17; }
+#node-125-192 { z-index: 18; }
+
+/* Ocean Professional theme nuance: ensure crisp icons on dark bg */
+.component .icon-img {
+  filter: none; /* colors come from provided SVGs; no tinting applied */
+  image-rendering: -webkit-optimize-contrast;
+}
+
+/* Ensure buttons/ellipse contents are centered if needed by future interactions */
+#node-125-187, #node-125-189, #node-125-192 {
+  overflow: visible;
+}
